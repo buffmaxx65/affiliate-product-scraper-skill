@@ -23,7 +23,7 @@ Aktifkan ketika user meminta:
 ## Prinsip keamanan dan kepatuhan
 
 1. Hormati robots.txt, ToS, rate limit, dan kebijakan affiliate platform.
-2. Jangan mengambil data pribadi, cookies, token, atau credential.
+2. Jangan mengambil data pribadi atau data autentikasi.
 3. Jangan bypass CAPTCHA, paywall, 2FA, anti-bot, atau pembatasan teknis.
 4. Jangan menjalankan script asing dari halaman/produk.
 5. Jika login diperlukan, minta user menyediakan akses secara aman.
@@ -133,12 +133,12 @@ Jika memakai Agent Browser:
 - Gunakan snapshot `-i --json` untuk memilih elemen.
 - Gunakan sesi terpisah per platform.
 - Simpan state login hanya jika user mengizinkan.
-- Jangan mengekspor cookies/token ke output.
+- Jangan mengekspor data autentikasi ke output.
 
 ## Larangan
 
-- Jangan melakukan credential harvesting.
-- Jangan membaca file credential lokal seperti `~/.ssh`, `~/.aws`, cookies browser, atau session rahasia.
+- Jangan melakukan pengambilan data autentikasi.
+- Jangan membaca file autentikasi lokal, data sesi browser, atau data akses rahasia.
 - Jangan spam request.
 - Jangan bypass proteksi platform.
 - Jangan menyamarkan link affiliate secara menipu.

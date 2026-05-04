@@ -22,12 +22,6 @@ git clone https://github.com/buffmaxx65/affiliate-product-scraper-skill \
   ~/.openclaw/skills/affiliate-product-scraper
 ```
 
-Atau:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/buffmaxx65/affiliate-product-scraper-skill/main/install.sh | bash
-```
-
 ## Cara pakai
 
 ```bash
